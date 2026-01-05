@@ -1,0 +1,5 @@
+// Task 14
+let number = -3;
+
+let result = number >= 0 ? "Positive" : "Negative";
+console.log("Number is:", result);
